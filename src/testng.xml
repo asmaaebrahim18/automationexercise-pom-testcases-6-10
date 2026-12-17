@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Session 10 - POM Test Cases 6 to 10">
+    <test name="Test Cases 6 to 10">
+        <classes>
+            <class name="tests.ContactUsTest"/>
+            <class name="tests.TestCasesPageTest"/>
+            <class name="tests.ProductsTest"/>
+            <class name="tests.SubscriptionTest"/>
+        </classes>
+    </test>
+</suite>
